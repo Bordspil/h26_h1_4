@@ -21,8 +21,10 @@ led = [
 """
 print("Velkomin í leikinn okkar")
 def dealer():
+    hann = choice(spil)
     for i in range(2):
-        hann = choice(spil)
+        if deler_stop <= hann:
+            hann = choice(spil)
     return hann
 #Led alltaf on
 money =1500
