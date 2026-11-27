@@ -3,6 +3,7 @@ from random import randint, choice
 #from machine import Pin ,PMW
 magn = 22
 spil =[2,3,4,5,6,7,8,9,10,11]
+deler_stop = 18
 magnuna=0
 
 """
@@ -19,10 +20,16 @@ led = [
 ]
 """
 print("Velkomin í leikinn okkar")
+def dealer():
+    for i in range(2):
+        hann = choice(spil)
+    return hann
 #Led alltaf on
 money =1500
-while True: #manneksjan
+while True: #manneksja
     print(f"{money}ISK")
+    spil_deler = dealer()
+    print(f"{spil_deler} þú fékkst frá dealer")
     for i in range (2):
         
         nuna = choice(spil)
@@ -36,4 +43,3 @@ while True: #manneksjan
     elif magnuna >=23:
         print(f"Þú tappaðir ): {money}")
         break
-    
