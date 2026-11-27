@@ -29,9 +29,9 @@ while True: #manneksjan
         print(f"Þú fégst  {nuna}")
         magnuna += nuna
         print(magnuna)
-    if magn ==22:
-            print("Þú vanst")
-            break
+    if magnuna == 22:
+        print("Þú vanst")
+        break
         
     elif magnuna >=23:
         print(f"Þú tappaðir ): {money}")
