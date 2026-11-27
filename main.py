@@ -1,0 +1,1 @@
+print("Daníel er cool")
