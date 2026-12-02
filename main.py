@@ -3,7 +3,7 @@ from machine import Pin
 from time import sleep_ms
 
 MARK = 22
-DEALER_STOP = 18
+DEALER_STOP = 17
 spil = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
 """
 takkar = [
@@ -19,6 +19,3 @@ led = [
     Pin(18, Pin.OUT, value=0),
 ]
 """
-
-
-        
