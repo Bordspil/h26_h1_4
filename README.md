@@ -34,4 +34,4 @@
    - **Guli takkinn:** Doublar bettið og gefur þér auka spil.
 
 ## Mynd af prótótýpuni
-![mynd](Prótótýpa.jpg)
+![mynd](Bordspil_lok_hannad.svg)
