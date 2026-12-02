@@ -22,3 +22,5 @@ led = [
 #wlcd.putstr(text) til að bæta texta við
 while True:
     peningur =1500
+    wlcd.putstr(peningur)
+    
