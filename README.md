@@ -1,5 +1,6 @@
 # h26_h1_4
 Aðalsteinn Magnason og Kacper Stefán Siwik
+
 # Tuttugu og tveir: Reglur
 
 **Markmið:** Að fá summu sem er nær 22 en hjá gjafaranum, án þess að fara yfir 22.
@@ -22,10 +23,15 @@ Aðalsteinn Magnason og Kacper Stefán Siwik
 - Ef leikmaðurinn fer yfir 22 tapar hann alltaf, jafnvel þótt gjafarinn fari líka yfir.
 
 
-## Hvað takkarinir gera
-Í byrjun á leiknum gera takkarnir þetta:
+## Hvað takkarinir gera í byrjun
    - **Rauði takkinn:** Lækkar bettið.
    - **Græni takkinn:** Hækkar bettið.
    - **Guli takkinn:** Byrjar leikinn.
-### bæti við á eftir
+
+## Hvað takkarnir gera eftir að leikurinn byrjar
+   - **Rauði takkinn:** Stand, heldur þér vil spilin sem þú hefur.
+   - **Græni takkinn:** Hit, færð auka spil.
+   - **Guli takkinn:** Doublar bettið og gefur þér auka spil.
+
+
 ![mynd](Protótópa.jpg)
