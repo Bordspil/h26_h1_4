@@ -1,6 +1,8 @@
 # h26_h1_4
 ***Aðalsteinn Magnason og Kacper Stefán Siwik***
 
+## Síðan fyrir reglunar 
+[Síðan](https://22.gripe/)
 # Tuttugu og tveir: Reglur
 
 **Markmið:** Að fá summu sem er nær 22 en hjá gjafaranum, án þess að fara yfir 22.
