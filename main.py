@@ -16,6 +16,5 @@ led = [
     Pin(15, Pin.OUT, value=0),
     Pin(16, Pin.OUT, value=0),
     Pin(17, Pin.OUT, value=0),
-    Pin(18, Pin.OUT, value=0),
 ]
 """
