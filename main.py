@@ -20,32 +20,5 @@ led = [
 ]
 """
 
-led[0].value(1)
 
-print("Velkominn í leikinn okkar")
-money=1500
-
-while money >= 100:
-    print(f"Þú átt {money} krónur")
-
-    vedmal =100
-    while True:
-        takki = -1
-        while takki == -1:
-            for i in range(3):
-                if takkar[i].value() ==0:
-                    sleep_ms(20)
-                    if takkar[i].value() ==0:
-                        sleep_ms(10)
-                    takki =i
-                    break
-            sleep_ms(10)
-        if takki == 0 and vedmal +100 <= money:
-            vedmal += 100
-        elif takki == 1 and vedmal > 100:
-            vedmal -= 100
-        elif takki ==2:
-            print(f"Þú veðjaðir {vedmal}")
-            break
-        print(f"Veðmál: {vedmal}")
         
