@@ -26,6 +26,6 @@
    - **Guli takkinn:** Byrjar leikinn.
 
 ## Hvað takkarnir gera eftir að leikurinn byrjar
-   - **Rauði takkinn:** Stand á höndini.
-   - **Græni takkinn:** Hit á höndini.
-   - **Guli takkinn:** Doublar bettið.
+   - **Rauði takkinn:** Stand, heldur þér vil spilin sem þú hefur.
+   - **Græni takkinn:** Hit, færð auka spil.
+   - **Guli takkinn:** Doublar bettið og gefur þér auka spil.
