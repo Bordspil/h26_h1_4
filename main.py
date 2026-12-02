@@ -40,3 +40,12 @@ while money >= 100:
                     takki =i
                     break
             sleep_ms(10)
+        if takki == 0 and vedmal +100 <= money:
+            vedmal += 100
+        elif takki == 1 and vedmal > 100:
+            vedmal -= 100
+        elif takki ==2:
+            print(f"Þú veðjaðir {vedmal}")
+            break
+        print(f"Veðmál: {vedmal}")
+        
