@@ -33,5 +33,5 @@ Aðalsteinn Magnason og Kacper Stefán Siwik
    - **Græni takkinn:** Hit, færð auka spil.
    - **Guli takkinn:** Doublar bettið og gefur þér auka spil.
 
-
-![mynd](Protótópa.jpg)
+## Mynd af prótótýpuni
+![mynd](Prótótýpa.jpg)
