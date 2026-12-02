@@ -1,5 +1,5 @@
 # h26_h1_4
-Aðalsteinn Magnason og Kacper Stefán Siwik
+***Aðalsteinn Magnason og Kacper Stefán Siwik***
 
 # Tuttugu og tveir: Reglur
 
