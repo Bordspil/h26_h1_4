@@ -20,9 +20,12 @@
 - Ef leikmaðurinn fer yfir 22 tapar hann alltaf, jafnvel þótt gjafarinn fari líka yfir.
 
 
-## Hvað takkarinir gera
-Í byrjun á leiknum gera takkarnir þetta:
+## Hvað takkarinir gera í byrjun
    - **Rauði takkinn:** Lækkar bettið.
    - **Græni takkinn:** Hækkar bettið.
    - **Guli takkinn:** Byrjar leikinn.
-### bæti við á eftir
+
+## Hvað takkarnir gera eftir að leikurinn byrjar
+   - **Rauði takkinn:** Stand á höndini.
+   - **Græni takkinn:** Hit á höndini.
+   - **Guli takkinn:** Doublar bettið.
